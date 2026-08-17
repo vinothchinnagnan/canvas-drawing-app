@@ -1,0 +1,10 @@
+{
+  "name": "canvas-drawing-app",
+  "version": "1.0.0",
+  "description": "CLI canvas drawing application",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  }
+}
